@@ -10,7 +10,6 @@ import {
   Mail,
   ArrowRight,
   Code2,
-  Palette,
   Rocket,
 } from "lucide-react";
 
