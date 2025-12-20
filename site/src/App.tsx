@@ -124,9 +124,8 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
               <div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                  I'm a software developer focused on building secure, scalable
-                  systems that power modern applications and solve real
-                  problems.
+                  I build scalable backend systems and blockchain solutions that
+                  solve real-world problems.
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   My expertise spans across backend architectures, blockchain
