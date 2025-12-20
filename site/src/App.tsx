@@ -3,7 +3,7 @@ import { Sidebar } from "./components/sidebar";
 import { ContactForm } from "./components/contact-form";
 import uniwagenImg from "./assets/png/uniwagen.png";
 import landRegistryImg from "./assets/png/land-registry.png";
-//import easyGreenImg from "./assets/easy-green.png";
+import easyGreenImg from "./assets/jpeg/easy-green.jpeg";
 import {
   Github,
   Linkedin,
@@ -11,6 +11,7 @@ import {
   ArrowRight,
   Code2,
   Rocket,
+  Server,
 } from "lucide-react";
 
 export default function App() {
@@ -39,8 +40,7 @@ export default function App() {
     {
       title: "Easy Green",
       description: "Loan and amortization application system (Backend Role)",
-      imageUrl:
-        "https://images.unsplash.com/photo-1741466071728-cc5691bfb535?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHdvcmtzcGFjZSUyMGxhcHRvcHxlbnwxfHx8fDE3NjYwNzcxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      imageUrl: easyGreenImg,
       tags: ["NestJS", "TypeScript", "MySQL"],
       githubUrl:
         "https://github.com/SoftwareENG-Group1/easy-green/tree/main/easy-green-backend",
@@ -107,104 +107,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* About Section */}
-        {/* <section
-          id="about"
-          className="min-h-screen flex items-center px-16 py-20 bg-muted/30"
-        >
-          <div className="max-w-5xl w-full">
-            <div className="mb-12">
-              <span className="text-secondary text-sm uppercase tracking-widest mb-4 block">
-                About Me
-              </span>
-              <h2 className="text-5xl mb-6 tracking-tight">
-                Building Digital Solutions That Matter
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-2 gap-12 mb-16">
-              <div>
-                <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                  I'm a passionate full-stack developer with over 5 years of
-                  experience creating web applications that combine stunning
-                  visuals with seamless functionality.
-                </p>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  My expertise spans across modern frameworks and technologies,
-                  with a particular focus on React, TypeScript, and Node.js. I
-                  believe great software is built at the intersection of design
-                  and engineering.
-                </p>
-              </div>
-
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-primary/10 rounded-lg">
-                    <Code2 className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="mb-2">Clean Code</h4>
-                    <p className="text-sm text-muted-foreground">
-                      Writing maintainable, scalable code that follows best
-                      practices
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-secondary/10 rounded-lg">
-                    <Palette className="w-6 h-6 text-secondary" />
-                  </div>
-                  <div>
-                    <h4 className="mb-2">Thoughtful Design</h4>
-                    <p className="text-sm text-muted-foreground">
-                      Creating intuitive interfaces that delight users
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-primary/10 rounded-lg">
-                    <Rocket className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="mb-2">Results Driven</h4>
-                    <p className="text-sm text-muted-foreground">
-                      Delivering projects that exceed expectations
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-           
-            <div className="grid grid-cols-4 gap-6">
-              <div className="p-6 bg-card border border-border rounded-lg">
-                <p className="text-3xl mb-2">5+</p>
-                <p className="text-sm text-muted-foreground">
-                  Years Experience
-                </p>
-              </div>
-              <div className="p-6 bg-card border border-border rounded-lg">
-                <p className="text-3xl mb-2">50+</p>
-                <p className="text-sm text-muted-foreground">
-                  Projects Completed
-                </p>
-              </div>
-              <div className="p-6 bg-card border border-border rounded-lg">
-                <p className="text-3xl mb-2">20+</p>
-                <p className="text-sm text-muted-foreground">Happy Clients</p>
-              </div>
-              <div className="p-6 bg-card border border-border rounded-lg">
-                <p className="text-3xl mb-2">100%</p>
-                <p className="text-sm text-muted-foreground">
-                  Satisfaction Rate
-                </p>
-              </div>
-            </div>
-          </div>
-        </section> */}
-
         <section
           id="about"
           className="min-h-screen flex items-center px-6 md:px-12 lg:px-16 py-20 bg-muted/30"
@@ -262,7 +164,7 @@ export default function App() {
 
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
-                    <Code2 className="w-6 h-6 text-primary" />
+                    <Server className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h4 className="mb-2">API Development</h4>
